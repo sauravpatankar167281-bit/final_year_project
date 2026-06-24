@@ -1,0 +1,25 @@
+monitoring:
+  cpu_interval_sec: 1
+  memory_interval_sec: 2
+  disk_interval_sec: 5
+alerts:
+  cpu_threshold_percent: 90
+  memory_threshold_percent: 85
+  disk_threshold_percent: 95
+  email:
+    enabled: false
+    smtp_server: smtp.gmail.com
+    port: 587
+    username: sauravpatankar167281@gmail.com
+    password: saurav2006*167281
+  webhooks:
+    discord_url: ""
+    slack_url: ""
+database:
+  path: "data/metrics.db"
+api:
+  host: "0.0.0.0"
+  port: 8000
+automation:
+  temp_cleanup_hour: 2
+  daily_report_hour: 20

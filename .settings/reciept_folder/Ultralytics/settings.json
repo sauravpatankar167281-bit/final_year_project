@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "C:\\Users\\Adminji\\eclipse-workspace\\final_year_project_\\.settings\\reciept_folder\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "bd31828330ac5bc16d0a62fa75c71e681024d2ca8f5d7802d20866a9a7745672",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

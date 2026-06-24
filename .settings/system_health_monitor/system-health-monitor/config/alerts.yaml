@@ -1,0 +1,19 @@
+rules:
+  - name: high_cpu
+    metric: cpu_percent
+    condition: ">"
+    threshold: 90
+    duration_sec: 60
+    actions: [desktop, email]
+  - name: low_disk
+    metric: disk_free_percent
+    condition: "<"
+    threshold: 10
+    duration_sec: 120
+    actions: [desktop, webhook]
+  - name: high_memory
+    metric: memory_percent
+    condition: ">"
+    threshold: 85
+    duration_sec: 60
+    actions: [desktop]
